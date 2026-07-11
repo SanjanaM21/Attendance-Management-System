@@ -1,0 +1,58 @@
+<html>
+<head>
+    <title>STUDENT ATTENDANCE MANAGEMENT</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<div class="container">
+    <h1>STUDENT ATTENDANCE MANAGEMENT</h1>
+    <div class="date-box">
+   <p> <b id="date"></b></p></div>
+    <input type="text"
+           id="studentName"
+           placeholder="Enter Student Name">
+    <button onclick="addStudent()">
+        Add Student
+    </button>
+    <table id="attendanceTable">
+        <thead>
+            <tr>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+    <div id="report">
+        <h3>Daily Report</h3>
+        <p>
+            Total Students:
+            <span id="total">0</span>
+        </p>
+        <p>
+            Present:
+            <span id="presentCount">0</span>
+        </p>
+        <p>
+            Absent:
+            <span id="absentCount">0</span>
+        </p>
+    </div>
+    <input type="text"
+           id="searchBox"
+           placeholder="Search Student"
+           onkeyup="searchStudent()">
+<div class="chart-container">
+<h3>Attendance Chart</h3>
+<canvas id="attendanceChart" width="300" height="300"></canvas>
+<script src="script.js"></script>
+</div>
+</div>
+
+</body>
+</html>
